@@ -1,0 +1,2 @@
+# Core server uses Python standard library. Optional media dependencies:
+-r ../requirements-media.txt
