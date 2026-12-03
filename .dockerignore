@@ -1,0 +1,17 @@
+**
+!requirements.txt
+!requirements-core.txt
+!requirements-media.txt
+!app.py
+!server.py
+!media_engine.py
+!cloud_runtime.py
+!wsgi.py
+!gunicorn.conf.py
+!entrypoint.py
+!static/
+!static/**
+!tools/
+!tools/**
+!LICENSE
+!THIRD_PARTY_NOTICES.md

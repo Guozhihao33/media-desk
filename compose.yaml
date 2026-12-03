@@ -1,0 +1,29 @@
+services:
+  desk:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MEDIA_DESK_STORAGE: /var/lib/media-desk
+    volumes:
+      - media-data:/var/lib/media-desk
+    expose:
+      - "10000"
+  https:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      DESK_DOMAIN: ${DESK_DOMAIN:?Set DESK_DOMAIN}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - desk
+volumes:
+  media-data:
+  caddy-data:
+  caddy-config:

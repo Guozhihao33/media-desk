@@ -1,0 +1,4 @@
+{$DESK_DOMAIN} {
+    encode zstd gzip
+    reverse_proxy desk:10000
+}

@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: media-desk
+    runtime: docker
+    region: singapore
+    plan: starter
+    numInstances: 1
+    healthCheckPath: /healthz
+    autoDeployTrigger: "off"
+    disk:
+      name: media-storage
+      mountPath: /var/lib/media-desk
+      sizeGB: 10
+    envVars:
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: MEDIA_DESK_STORAGE
+        value: /var/lib/media-desk
+      - key: SCHEDULER_ENABLED
+        value: "true"
+      - key: TIKHUB_API_KEY
+        sync: false
+      - key: JUSTONE_API_TOKEN
+        sync: false
+      - key: AI302_API_KEY
+        sync: false
+      - key: BRAVE_SEARCH_API_KEY
+        sync: false
+      - key: CREATION_API_BASE
+        sync: false
+      - key: CREATION_API_KEY
+        sync: false
+      - key: CREATION_MODEL
+        sync: false

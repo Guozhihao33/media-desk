@@ -1,0 +1,25 @@
+# Credentials and runtime state, at any depth
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.sqlite*
+*.db
+*.db-*
+data/
+uploads/
+exports/
+backups/
+storage/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log
+*.zip
+*.tar.gz
