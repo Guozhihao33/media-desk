@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f1b"><title>Media Desk · 内容工作台</title>
+<link rel="stylesheet" href="/static/styles.css"><script src="/static/app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" aria-label="主导航">
+<a class="brand" href="#today" aria-label="Media Desk 内容工作台"><img class="brand-logo" src="/static/brand/media-desk-logo.svg" alt="Media Desk"><span class="brand-sub">Media Desk · 内容工作台</span></a>
+<nav id="nav"></nav>
+<div class="sidebar-brand-note">让每一次创作，<br>都有自己的表达。</div><div class="sidebar-foot"><img class="avatar" src="/static/brand/workspace-mark.svg" alt="工作空间"><div><strong>我的内容账号</strong><small>让创作有据可查</small></div></div>
+</aside>
+<div class="main-shell"><header class="topbar"><div><span id="breadcrumb">工作空间</span><span class="slash">/</span><span id="page-label">今日工作台</span></div><div class="topbar-right"><span class="local-dot"></span><span>本机工作空间</span><span class="top-date" id="clock"></span><button id="refresh" class="icon-button" aria-label="刷新工作台"></button></div></header>
+<main id="main" tabindex="-1"><div class="loading-state">正在读取本地资料…</div></main>
+<footer class="footer"><span>来源可查 · 缺失留空 · 原创优先</span><span>我的内容账号 · 个人创作空间</span></footer>
+</div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+</body></html>
